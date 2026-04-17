@@ -1,5 +1,5 @@
 import { APIRequestContext } from "@playwright/test";
-import tokenData from '../test-data/Token-data.json';   
+import tokenData from '../test-data/Token-Data.json';   
 
 export async function getToken(request:APIRequestContext){
 
