@@ -1,7 +1,7 @@
 import {APIRequestContext} from '@playwright/test';
 import PostData from '../test-data/Post-data.json';
 import PutData from '../test-data/Put-Data.json';
-import PatchData from '../test-data/Patch-data.json';
+import PatchData from '../test-data/Patch-Data.json';
 
 
 

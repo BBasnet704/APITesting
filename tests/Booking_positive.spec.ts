@@ -1,5 +1,4 @@
-import {test,request, expect} from '@playwright/test';
-import {APIRequestContext} from '@playwright/test'; 
+import {test,request, expect} from '@playwright/test'; 
 import {getToken} from '../utilities/authHelper';   
 import {createBooking,retrieveBooking,updateFullBooking,partialUpdateBooking,deleteBooking} from '../utilities/apiHelpers';
 
